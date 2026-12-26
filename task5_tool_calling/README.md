@@ -13,7 +13,6 @@ The application understands natural language requests, selects an appropriate Py
 - Google Gemini API
 - Google GenAI SDK
 - Pydantic
-- SQLite (not used in this task)
 - Python Logging
 - JSON
 
