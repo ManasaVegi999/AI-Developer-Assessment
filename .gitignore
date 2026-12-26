@@ -6,4 +6,3 @@ __pycache__/
 **/__pycache__/
 *.pyc
 **/maintenance.db
-**/tool_execution.log

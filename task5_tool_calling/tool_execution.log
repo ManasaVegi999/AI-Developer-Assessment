@@ -1,0 +1,32 @@
+2026-12-24 15:25:57,358 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-12-24 15:31:55,592 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-24 15:31:55,642 - WARNING - Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-24 15:31:55,642 - INFO - MODEL DECISION: Function call requested
+2026-12-24 15:31:55,644 - INFO - TOOL NAME: calculate_downtime
+2026-12-24 15:31:55,644 - INFO - TOOL ARGUMENTS: {'cost_per_hour': 2000, 'hours': 5}
+2026-12-24 15:31:55,645 - INFO - TOOL RESULT: {'tool': 'calculate_downtime', 'downtime_hours': 5.0, 'cost_per_hour': 2000.0, 'total_downtime_cost': 10000.0}
+2026-12-24 15:31:56,015 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 400 Bad Request"
+2026-12-24 15:35:20,485 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-24 15:35:20,534 - WARNING - Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-24 15:35:20,534 - INFO - MODEL DECISION: Function call requested
+2026-12-24 15:35:20,535 - INFO - TOOL NAME: calculate_downtime
+2026-12-24 15:35:20,535 - INFO - TOOL ARGUMENTS: {'hours': 5, 'cost_per_hour': 2000}
+2026-12-24 15:35:20,537 - INFO - TOOL RESULT: {'tool': 'calculate_downtime', 'downtime_hours': 5.0, 'cost_per_hour': 2000.0, 'total_downtime_cost': 10000.0}
+2026-12-24 15:35:30,676 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-24 15:35:30,680 - INFO - FINAL RESPONSE: The total downtime cost for 5 hours at 2,000 rupees per hour is 10,000 rupees.
+2026-12-24 15:40:48,668 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-24 15:40:48,735 - WARNING - Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-24 15:40:48,735 - INFO - MODEL DECISION: Function call requested
+2026-12-24 15:40:48,736 - INFO - TOOL NAME: estimate_repair_cost
+2026-12-24 15:40:48,736 - INFO - TOOL ARGUMENTS: {'parts_cost': 3000, 'labor_cost': 1500}
+2026-12-24 15:40:48,737 - INFO - TOOL RESULT: {'tool': 'estimate_repair_cost', 'parts_cost': 3000.0, 'labor_cost': 1500.0, 'total_repair_cost': 4500.0}
+2026-12-24 15:40:53,771 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-24 15:40:53,776 - INFO - FINAL RESPONSE: The total estimated repair cost is 4,500 rupees (3,000 for spare parts plus 1,500 for labor).
+2026-12-24 15:42:01,016 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-24 15:42:01,100 - WARNING - Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-24 15:42:01,100 - INFO - MODEL DECISION: Function call requested
+2026-12-24 15:42:01,100 - INFO - TOOL NAME: generate_summary
+2026-12-24 15:42:01,100 - INFO - TOOL ARGUMENTS: {'report_text': 'The industrial motor overheated due to excessive load. The technician inspected the motor and replaced the damaged bearing. The machine is now working normally.'}
+2026-12-24 15:42:01,101 - INFO - TOOL RESULT: {'tool': 'generate_summary', 'summary': 'The industrial motor overheated due to excessive load. The technician inspected the motor and replaced the damaged bearing. The machine is now working normally.', 'original_length': 160}
+2026-12-24 15:42:01,973 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-24 15:42:01,976 - INFO - FINAL RESPONSE: The industrial motor overheated due to excessive load, but after a technician inspected it and replaced the damaged bearing, the machine is now working normally.
